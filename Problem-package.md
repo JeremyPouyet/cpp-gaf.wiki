@@ -30,5 +30,5 @@ $>  make -C problems/test/
 ```
 Or thanks to makeAll.sh that will recompile the framework and each project:
 ```shell
-$> ./makeAll.sh
+$> make problems
 ```
